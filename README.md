@@ -1,6 +1,13 @@
-# Gimbal-Tracker
+<div align="center">
 
-A gimbal system for object tracking.
+# 🎯 Gimbal-Tracker
+
+**A gimbal system for object tracking.**
+
+![Status](https://img.shields.io/badge/status-archived-lightgrey?style=flat-square)
+![Field](https://img.shields.io/badge/field-computer%20vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+</div>
 
 **This project is archived and is no longer under active development.**
 
